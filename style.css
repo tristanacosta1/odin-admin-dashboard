@@ -29,8 +29,6 @@ h1, h2, h3, h4, h5, h6, p, blockquote, input, button, textarea {
 body {
     display: grid;
     grid-template-columns: 1fr 3.5fr;
-    grid-template-rows: 1fr 5fr;
-    height: 100vh;
 }
 
 header {
@@ -39,10 +37,11 @@ header {
     grid-template-columns: 7fr 3fr;
     grid-template-rows: 1fr 2fr;
     background: #ffffff;
-    box-shadow: 0px 5px lightgray;
-    padding: 15px 60px 15px 40px;
+    box-shadow: 0px 5px 5px lightgrey;
+    padding: 15px 60px 0px 40px;
     align-items: center;
     font-family: var(--font-primary);
+    z-index: 10;
 }
 
 header img {
@@ -52,10 +51,6 @@ header img {
     aspect-ratio: 1 / 1;
     object-fit: cover; 
     border-radius: 50%;
-}
-
-.search {
-
 }
 
 .search input {
@@ -113,6 +108,10 @@ header img {
     background: #1892d3;
     color: white;
     font-family: var(--font-primary);
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    align-self: start;
 }
 
 .sidebar h1 {
@@ -131,5 +130,34 @@ nav {
 }
 
 main {
-    background: blue;
+    background: #e1e8f0;
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 20px;
+    padding: 40px 20px;
+}
+
+.project-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: repeat(3, 200px);
+    gap: 20px;
+}
+
+.project-card {
+    position: relative;
+    background: white;
+    border-radius: 7px;
+    overflow: hidden;
+    box-shadow: 3px 3px 5px lightgray;
+}
+
+.project-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 7px;
+    background: #7c9a9a;
 }
