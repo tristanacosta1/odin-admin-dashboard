@@ -63,11 +63,23 @@ header img {
     border-radius: 50%;
 }
 
+.search {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 20px;
+}
+
+.search img {
+    width: 25px;
+    height: auto;
+    align-self: center;
+}
+
 .search input {
     width: 100%;
     border: none;
     background: #e0e9f2;
-    line-height: 1.6;
+    line-height: 2;
     border-radius: 9999px;
 }
 
@@ -77,6 +89,12 @@ header img {
     align-items: center;
     grid-auto-flow: column;
     grid-template-columns: max-content 1fr;
+}
+
+.notif {
+    width: 20px;
+    height: auto;
+    align-self: center;
 }
 
 .profile h3 {
@@ -126,8 +144,27 @@ header img {
     align-self: start;
 }
 
-.sidebar h1 {
-    margin: 10px 0 0 20px;
+.logo {
+    margin: 20px 20px 0 20px;
+}
+
+.logo img {
+    width: 40px;
+    height: auto;
+    filter: invert(100%);
+    align-self: center;
+}
+
+.navbar-one img, .navbar-two img {
+    width: 20px;
+    height: auto;
+    filter: invert(100%);
+}
+
+.sidebar a, .logo {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 10px;
 }
 
 .sidebar a {
@@ -172,8 +209,10 @@ main p {
     border-radius: 7px;
     overflow: hidden;
     box-shadow: 3px 3px 5px lightgray;
-    padding: 20px 50px 0 30px;
+    padding: 20px 50px 20px 30px;
     font-family: var(--font-primary);
+    display: grid;
+    grid-template-rows: auto auto 1fr;
 }
 
 .project-card p {
@@ -188,6 +227,22 @@ main p {
     bottom: 0;
     width: 7px;
     background: #7c9a9a;
+}
+
+.project-actions {
+    display: grid;
+    justify-content: end;
+    align-content: end;
+    grid-template-columns: auto auto auto;
+    gap: 25px;
+
+}
+
+.project-actions img {
+    width: 25px;
+    height: auto;
+    align-self: center;
+    filter: gray;
 }
 
 .main-aside {
